@@ -4,10 +4,19 @@ Giữ các đề mục và điền nội dung vào từng chỗ trống. Nếu c
 
 ## 1. Dữ liệu
 
-- **Weight khởi tạo** …
-- **Số ảnh test và số box theo từng lớp** (`car`, `truck`, `pedestrian`) …
-- **Cách tôi chọn 20 ảnh vòng 0 và lý do** …
-- **Quy ước tôi tự thêm khi gán nhãn** (kèm ID ảnh nếu có) …
+- **Weight khởi tạo** yolo26n.pt
+- **Số ảnh test và số box theo từng lớp** (`car`, `truck`, `pedestrian`) 
+
+30 ảnh test; số box theo từng lớp:
+|Lớp |	Số box|
+|:---|:---|
+|car |	82 |
+|truck|	5 |
+|pedestrian |	10 |
+
+- **Cách tôi chọn 20 ảnh vòng 0 và lý do** N/A. Dùng ảnh mặc định có sẵn.
+- **Quy ước tôi tự thêm khi gán nhãn** (kèm ID ảnh nếu có) vật có thể gán nhãn nhưng bị cắt ở rìa ảnh: nếu vẫn nhận diện được mà có thể gán box không thấp hơn 16px thì vẫn giữ nhãn lại
+
 
 ## 2. Kết quả từng phase
 
